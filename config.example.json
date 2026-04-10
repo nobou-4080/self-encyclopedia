@@ -1,0 +1,24 @@
+{
+  "project": "self-encyclopedia",
+  "description": "自律編纂型・個人百科事典 — エラーや学びをObsidianへ自動蓄積",
+
+  "paths": {
+    "vault": "C:\\Users\\YOUR_USERNAME\\Documents\\MyObsidianVault",
+    "cases": "C:\\Users\\YOUR_USERNAME\\Documents\\MyObsidianVault\\01_Cases",
+    "glossary": "C:\\Users\\YOUR_USERNAME\\Documents\\MyObsidianVault\\02_Glossary",
+    "index": "C:\\Users\\YOUR_USERNAME\\Documents\\MyObsidianVault\\Index.md",
+    "scripts": "C:\\Projects\\self-encyclopedia\\scripts"
+  },
+
+  "ollama": {
+    "model": "qwen2.5:14b",
+    "fallback": "gemma2:9b",
+    "endpoint": "http://localhost:11434",
+    "description": "ローカルLLM — 下書き生成・用語抽出に使用"
+  },
+
+  "templates": {
+    "case_study": "scripts/template_case.md",
+    "glossary_entry": "scripts/template_glossary.md"
+  }
+}

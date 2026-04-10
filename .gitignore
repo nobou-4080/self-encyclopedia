@@ -1,0 +1,14 @@
+# 個人設定（パスが含まれるため公開しない）
+config.json
+.mcp.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Obsidian Vault（記事データは公開しない）
+*.obsidian/

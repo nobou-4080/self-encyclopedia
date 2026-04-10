@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "obsidian-vault": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@anthropic-ai/mcp-filesystem",
+        "C:\\Users\\YOUR_USERNAME\\Documents\\MyObsidianVault"
+      ]
+    }
+  }
+}
